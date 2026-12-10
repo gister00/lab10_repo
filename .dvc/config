@@ -1,0 +1,5 @@
+[core]
+    remote = storage
+['remote "storage"']
+    url = ssh://baranczykm@ssh.mini.pw.edu.pl/home/samba/baranczykm/lab10_project
+    user = baranczykm
